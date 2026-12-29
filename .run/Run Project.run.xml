@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run Project" type="PythonConfigurationType" factoryName="Python">
+    <option name="SDK_HOME" value="E:/st_gallen_event_pipeline/.venv_pipeline/Scripts/python.exe" />
+    <option name="SDK_NAME" value="" />
+    <option name="IS_MODULE_SDK" value="false" />
+    <option name="WORKING_DIRECTORY" value="E:/st_gallen_event_pipeline" />
+    <option name="SCRIPT_NAME" value="E:/st_gallen_event_pipeline/run.py" />
+    <option name="ADD_CONTENT_ROOTS" value="true" />
+    <method v="2" />
+  </configuration>
+</component>

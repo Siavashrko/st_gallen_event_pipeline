@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+pandas
+jsonschema
+python-dotenv
+lxml
+pytest
+genson
+tzdata

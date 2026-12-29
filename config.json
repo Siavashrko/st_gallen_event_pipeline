@@ -1,0 +1,25 @@
+{
+    "location": {
+    "city": "St. Gallen",
+    "country": "Switzerland",
+    "latitude": 47.4245,
+    "longitude": 9.3767,
+    "radius_km": 15
+},
+    "data_range": {
+      "days_ahead": 30
+    },
+    "schedule": {
+      "day": "Monday",
+      "time": "05:00",
+      "timezone": "Europe/Zurich"
+    },
+    "categories": [
+      "nightlife_music",
+      "sports",
+      "culture",
+      "talks_university",
+      "food_drinks",
+      "other"
+    ]
+}
