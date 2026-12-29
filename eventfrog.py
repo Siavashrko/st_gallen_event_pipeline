@@ -300,10 +300,6 @@ if __name__ == "__main__":
     main()
 raw_path = Path(__file__).parent / "data" / "events_raw.json"
 
-with open(raw_path, "r", encoding="utf-8") as file:
-    data = json.load(file)
 
-print("Raw events:", len(data["events"]))
-print("Raw events:", len(data["locations"]))
 
 
